@@ -1,42 +1,28 @@
-<img src="assets/banner.png" alt="Amin Sharifi-Tabar, Data Science and AI" width="100%">
+<div align="center">
 
-### Hi, I'm Amin
+<a href="https://github.com/sorassword/typhoon-sand-table">
+<img src="https://raw.githubusercontent.com/sorassword/typhoon-sand-table/main/docs/media/machine_running.webp" width="760" alt="A rebuilt 3D printer drawing Pacific typhoon tracks into sand on a printed map of Japan">
+</a>
 
-I build AI and data products that turn messy data into knowledge people can actually use, from data pipelines and ML models to the dashboards and interfaces on top.
+<sub>Typhoon Sand Table: 75 years of Pacific typhoons, drawn into sand by a resurrected 3D printer. <a href="https://github.com/sorassword/typhoon-sand-table">Repository</a></sub>
 
-- Data Science & AI student at **Hochschule Düsseldorf** (DAISY)
-- AI Solutions Expert at **Trusted Shops**, working on AI enablement and chatbot optimisation
-- Founder and chair of **[Düsseldorfer Hochschul Consulting e.V.](https://d-h-consulting.de/)**, Germany's first AI-focused student consultancy
-- Based in Düsseldorf, Germany
+</div>
 
-### Featured work
+## Arian Sharifi-Tabar
 
-| Project | What it is | Stack |
-|---|---|---|
-| **[Paradise under Pressure](https://github.com/sorassword/paradise-under-pressure)** ([live](https://sorassword.github.io/paradise-under-pressure/)) | Interactive 3D globe telling the story of Pacific island nations: tourism, ocean warming, emissions and natural disasters | Three.js, JavaScript |
-| **[AI Sales Dashboard](https://github.com/sorassword/ai-sales-dashboard)** | Retail analytics showing how usage of an AI sales assistant relates to revenue (anonymised client prototype) | FastAPI, SvelteKit 5, TypeScript |
-| **[Air-Writing Recognition](https://github.com/sorassword/gesture-recognition-hmm)** | Draw letters in the air and the webcam recognises them in real time, 92 % accuracy | MediaPipe, HMM, Python |
-| **[Particle Life](https://github.com/sorassword/particle-life)** ([demo](https://huggingface.co/spaces/41yannik/particle-life)) | Emergent behaviour from a single force matrix, physics sped up 127x with spatial hashing and Numba | NumPy, Numba, Vispy |
+I study Data Science, AI & Intelligent Systems (B.Sc.) at Hochschule Düsseldorf and work in the AI Solutions team at Trusted Shops on a generative customer chatbot. I founded and chair Düsseldorfer Hochschul Consulting, a student AI consultancy. My projects range from data pipelines and ML models to dashboards and physical data installations.
 
-### Tech I work with
+## Selected work
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square&logo=google&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Svelte](https://img.shields.io/badge/SvelteKit-FF3E00?style=flat-square&logo=svelte&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
+| Project | What it is |
+|---|---|
+| [typhoon-sand-table](https://github.com/sorassword/typhoon-sand-table) | Real IBTrACS storm tracks turned into G-code, drawn into sand on a 3D-printed map of Japan with a rebuilt printer frame on an Arduino Mega. Python, standard library only. |
+| [gesture-recognition-hmm](https://github.com/sorassword/gesture-recognition-hmm) | Draw letters in the air, the webcam recognises them in real time. MediaPipe landmarks and one Gaussian HMM per class, 92 % accuracy on unseen recordings of known people. Team project. |
+| [particle-life](https://github.com/sorassword/particle-life) | Emergent particle behaviour from one attraction/repulsion matrix. Spatial hashing and Numba made the physics 127x faster. [Live demo](https://huggingface.co/spaces/41yannik/particle-life). Team project. |
+| [ai-sales-dashboard](https://github.com/sorassword/ai-sales-dashboard) | Dashboard relating AI sales-assistant usage to revenue for a multi-store retailer. FastAPI, SvelteKit 5, typed API contract. Synthetic data. |
+| [paradise-under-pressure](https://github.com/sorassword/paradise-under-pressure) | Interactive 3D globe on Pacific island nations: tourism, ocean warming, emissions, disasters. Three.js, no build step. [Live](https://sorassword.github.io/paradise-under-pressure/) |
+| [agentic-workshop](https://github.com/sorassword/agentic-workshop) | Hands-on repository for a coding workshop held at Düsseldorfer Hochschul Consulting on 20.11.2026 (in German). |
 
-### Currently
+## Contact
 
-Helping small and mid-sized companies find and implement sensible AI use cases with DHC.
-
-### Contact
-
-[LinkedIn](https://www.linkedin.com/in/arian-sharifi-tabar-a71682393/) · [Düsseldorfer Hochschul Consulting](https://d-h-consulting.de/)
+[LinkedIn](https://www.linkedin.com/in/arian-sharifi-tabar-a71682393/) · [d-h-consulting.de](https://d-h-consulting.de)
